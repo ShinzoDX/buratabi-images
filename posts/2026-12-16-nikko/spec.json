@@ -1,0 +1,16 @@
+{
+  "out_dir": "posts/2026-12-16-nikko",
+  "target": "カップル向け",
+  "area": "栃木 日光",
+  "title": "冬デート3選",
+  "sub": "雪景色の世界遺産と絶景の滝",
+  "cover_photo": "https://images.unsplash.com/photo-1737816576598-e2f297e8cf8a?auto=format&fit=crop&w=1600&q=85",
+  "spots": [
+    {"name": "日光東照宮", "lines": ["雪化粧の社殿が美しい世界遺産", "日光駅からバス約7分+徒歩"],
+     "photo": "https://images.unsplash.com/photo-1737815369892-6a531ef01e53?auto=format&fit=crop&w=1600&q=85"},
+    {"name": "華厳の滝", "lines": ["落差97mの迫力ある名瀑", "バス停「中禅寺温泉」から徒歩5分"],
+     "photo": "https://images.unsplash.com/photo-1584813497170-6b99d088d6fa?auto=format&fit=crop&w=1600&q=85"},
+    {"name": "憾満ヶ淵(並び地蔵)", "lines": ["約70体のお地蔵さまが並ぶ小道", "日光駅からバス+徒歩約15分"],
+     "photo": "https://images.unsplash.com/photo-1608222230954-bf84e90417d2?auto=format&fit=crop&w=1600&q=85"}
+  ]
+}
