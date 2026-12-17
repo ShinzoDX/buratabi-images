@@ -1,0 +1,17 @@
+{
+  "out_dir": "posts/2026-12-17-hakone",
+  "target": "家族向け",
+  "area": "神奈川 箱根",
+  "title": "子連れ3選",
+  "sub": "芦ノ湖と富士山をめぐる冬旅",
+  "cover_photo": "/tmp/claude-0/f863859d-66c2-5e2a-b3e2-da5cb08af03a/scratchpad/cover_crop.jpg",
+  "cover_photo_source": "https://www.pexels.com/photo/scenic-view-of-pirate-ship-on-lake-ashi-with-mount-fuji-31384128/ (左寄せで4:5に切り抜き)",
+  "spots": [
+    {"name": "箱根神社(平和の鳥居)", "lines": ["芦ノ湖に建つ赤い鳥居が名物", "参拝無料・元箱根から徒歩約10分"],
+     "photo": "https://images.pexels.com/photos/20408262/pexels-photo-20408262.jpeg?auto=compress&cs=tinysrgb&w=1600"},
+    {"name": "箱根海賊船", "lines": ["富士山を眺めて芦ノ湖をクルーズ", "桃源台港〜元箱根港 約25〜40分"],
+     "photo": "https://images.pexels.com/photos/31266605/pexels-photo-31266605.jpeg?auto=compress&cs=tinysrgb&w=1600"},
+    {"name": "大涌谷", "lines": ["白い湯けむりが上がる火山の谷", "早雲山駅からロープウェイ約10分"],
+     "photo": "https://images.pexels.com/photos/4107400/pexels-photo-4107400.jpeg?auto=compress&cs=tinysrgb&w=1600"}
+  ]
+}
