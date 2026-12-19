@@ -1,0 +1,16 @@
+{
+  "out_dir": "posts/2026-12-19-furusato",
+  "target": "家族向け",
+  "area": "日光・箱根・京都",
+  "title": "旅して応援3選",
+  "sub": "旅先で使えるクーポン返礼品",
+  "cover_photo": "https://images.unsplash.com/photo-1737816576598-e2f297e8cf8a?auto=format&fit=crop&w=1600&q=85",
+  "spots": [
+    {"name": "栃木 日光東照宮のまち", "lines": ["世界遺産の日光を泊まりで満喫", "寄付10,000円〜(栃木県)"],
+     "photo": "https://images.unsplash.com/photo-1737815369892-6a531ef01e53?auto=format&fit=crop&w=1600&q=85"},
+    {"name": "神奈川 箱根町(湯本温泉)", "lines": ["芦ノ湖と温泉をめぐる箱根旅", "寄付20,000円〜(箱根町)"],
+     "photo": "https://images.pexels.com/photos/31266605/pexels-photo-31266605.jpeg?auto=compress&cs=tinysrgb&w=1600"},
+    {"name": "京都府 京都市", "lines": ["古都の宿泊に使えるクーポン", "寄付3,000円〜(京都市)"],
+     "photo": "https://images.pexels.com/photos/18848772/pexels-photo-18848772.jpeg?auto=compress&cs=tinysrgb&w=1600"}
+  ]
+}
