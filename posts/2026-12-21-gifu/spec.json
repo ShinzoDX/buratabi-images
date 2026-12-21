@@ -1,0 +1,34 @@
+{
+ "out_dir": "posts/2026-12-21-gifu",
+ "target": "カップル向け",
+ "area": "岐阜 白川郷・高山",
+ "title": "雪景色デート3選",
+ "sub": "雪の世界遺産と飛騨の町並み",
+ "cover_photo": "https://images.pexels.com/photos/31209049/pexels-photo-31209049.jpeg",
+ "spots": [
+  {
+   "name": "白川郷",
+   "lines": [
+    "雪をかぶった合掌造りの集落",
+    "高山駅からバスで約50分"
+   ],
+   "photo": "https://images.pexels.com/photos/33755409/pexels-photo-33755409.jpeg"
+  },
+  {
+   "name": "高山の雪の町並み",
+   "lines": [
+    "川沿いに木造の家がならぶ",
+    "古い町並みは駅から徒歩15分"
+   ],
+   "photo": "https://images.pexels.com/photos/16500575/pexels-photo-16500575.jpeg"
+  },
+  {
+   "name": "飛騨の雪の街",
+   "lines": [
+    "雪の通りをふたりで散策",
+    "冬は高山に泊まって巡ろう"
+   ],
+   "photo": "https://images.pexels.com/photos/20255371/pexels-photo-20255371.jpeg"
+  }
+ ]
+}
