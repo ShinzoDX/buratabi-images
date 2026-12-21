@@ -1,0 +1,16 @@
+{
+  "out_dir": "posts/2026-12-22-nagano",
+  "target": "家族向け",
+  "area": "長野",
+  "title": "雪の旅3選",
+  "sub": "サルも温泉に入る冬の長野",
+  "cover_photo": "https://images.pexels.com/photos/30988648/pexels-photo-30988648.jpeg",
+  "spots": [
+    {"name": "地獄谷野猿公苑", "lines": ["温泉に入る野生のサルに会える", "冬は9:00〜16:00・徒歩35分"],
+     "photo": "https://images.pexels.com/photos/30759482/pexels-photo-30759482.jpeg"},
+    {"name": "松本城", "lines": ["雪山を背にそびえる国宝の城", "松本駅から徒歩約20分"],
+     "photo": "https://images.pexels.com/photos/31214712/pexels-photo-31214712.jpeg"},
+    {"name": "山ノ内町の雪の温泉街", "lines": ["雪の街をそぞろ歩き", "湯田中駅から徒歩かバス"],
+     "photo": "https://images.pexels.com/photos/31161271/pexels-photo-31161271.jpeg"}
+  ]
+}
