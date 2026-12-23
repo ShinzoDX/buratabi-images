@@ -1,0 +1,13 @@
+{
+  "out_dir": "posts/2026-12-23-hakodate",
+  "target": "カップル向け",
+  "area": "北海道 函館",
+  "title": "夜景デート3選",
+  "sub": "泊まって見たい冬の函館",
+  "cover_photo": "https://images.pexels.com/photos/30590878/pexels-photo-30590878.jpeg",
+  "spots": [
+    {"name": "函館山の夜景", "lines": ["宝石をちりばめたような夜景", "ロープウェイで約3分"], "photo": "https://images.pexels.com/photos/36053253/pexels-photo-36053253.jpeg"},
+    {"name": "金森赤レンガ倉庫", "lines": ["港町らしい赤レンガの街並み", "十字街電停から徒歩約5分"], "photo": "posts/2026-12-23-hakodate/src_kanemori.jpg"},
+    {"name": "函館市電", "lines": ["雪の街をレトロな電車で散歩", "函館駅前から乗れる"], "photo": "https://images.pexels.com/photos/39083407/pexels-photo-39083407.jpeg"}
+  ]
+}
