@@ -1,0 +1,34 @@
+{
+ "out_dir": "posts/2026-12-26-furusato",
+ "target": "カップル向け",
+ "area": "函館・山ノ内・箱根",
+ "title": "旅して応援3選",
+ "sub": "旅先で使える返礼品",
+ "cover_photo": "https://images.pexels.com/photos/30590878/pexels-photo-30590878.jpeg",
+ "spots": [
+  {
+   "name": "北海道 函館市",
+   "lines": [
+    "函館の宿で使えるクーポン",
+    "寄付40,000円→12,000円分"
+   ],
+   "photo": "https://images.pexels.com/photos/36053253/pexels-photo-36053253.jpeg"
+  },
+  {
+   "name": "長野 山ノ内町",
+   "lines": [
+    "温泉街で使える宿泊補助券",
+    "寄付50,000円→15,000円分"
+   ],
+   "photo": "https://images.pexels.com/photos/31161271/pexels-photo-31161271.jpeg"
+  },
+  {
+   "name": "神奈川 箱根町",
+   "lines": [
+    "湯本温泉の宿で使えるクーポン",
+    "寄付額は各ページで確認"
+   ],
+   "photo": "https://images.pexels.com/photos/31266605/pexels-photo-31266605.jpeg?auto=compress&cs=tinysrgb&w=1600"
+  }
+ ]
+}

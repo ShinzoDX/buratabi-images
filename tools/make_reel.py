@@ -65,7 +65,7 @@ def end_card(base, area):
         f = font(FB, s)
         while d.textlength(t, font=f) > W - 120 and s > 30: s -= 4; f = font(FB, s)
         d.text(((W - d.textlength(t, font=f)) / 2, y), t, font=f, fill=c)
-    ct(960, f'{area}の宿は', 64, (255, 255, 255))
+    ct(960, f'{area}の' + os.environ.get('END_WORD', '宿') + 'は', 64, (255, 255, 255))
     ct(1050, 'プロフィールのリンクから', 64, YEL)
     ct(1170, '一緒に行きたい人に送ってね', 46, (255, 255, 255))
     ct(1260, '@gorira_buratabi', 40, (220, 220, 220))
