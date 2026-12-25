@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ぶらたびゴリラの旅の予約ページ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#1f4d36,#12291d);--ink:#fff8e6;--card:light-dark(#fff8e6,#1d3b2b);--cink:light-dark(#1f2a22,#fff8e6);--ban:#ffd23f;--leaf:#7cc47f;--soil:#8a5a3b}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "M PLUS Rounded 1c",system-ui,sans-serif;overflow-x:clip}
+main{max-width:560px;margin:0 auto;padding:0 18px 40px}
+a{color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.pr{background:var(--ban);color:#1f2a22;font-size:13px;text-align:center;padding:6px 12px}
+header{text-align:center;padding:26px 0 8px}
+header .icon{width:min(56vw,220px);height:auto;aspect-ratio:1;display:block;margin:0 auto;border-radius:50%;border:5px solid var(--ban);background:#fff;object-fit:cover}
+h1{font-size:34px;line-height:1.1;font-weight:800;margin:14px 0 6px}
+header p{margin:0;opacity:.9}
+</style>
+<div class="pr">※このページにはアフィリエイト広告(PR)を含みます</div>
+<main>
+<header>
+<img class="icon" src="gorilla.jpg" alt="ぶらたびゴリラのアイコン(手をふるゴリラ)" width="400" height="400">
+<h1>旅の予約はこちら</h1>
+<p>ぶらたびゴリラが紹介したエリアの宿を、そのまま探せます</p>
+</header>
+
+<style>
+.area{background:var(--card);color:var(--cink);border-radius:18px;padding:18px;margin:22px 0}
+.area h2{font-size:20px;margin:0 0 4px}
+.area .sub{font-size:13px;opacity:.75;margin:0 0 12px}
+.area ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.area li{display:flex;justify-content:space-between;gap:10px;border-top:1px solid color-mix(in srgb,var(--cink) 15%,transparent);padding-top:8px}
+.area li b{font-weight:800}
+.area li span{font-size:13px;opacity:.8;text-align:end}
+</style>
+<!--AREA-START-->
+<section class="area" id="area">
+<h2>最近紹介したエリア</h2>
+<p class="sub">2026年12月23日 更新</p>
+<ul>
+<li><b>山形県(銀山温泉)</b><span>能登屋旅館・藤屋・古山閣</span></li>
+<li><b>東京(クリスマスイルミ)</b><span>六本木けやき坂・渋谷 青の洞窟・恵比寿ガーデンプレイス</span></li>
+<li><b>北海道(函館)</b><span>函館山の夜景・金森赤レンガ倉庫・函館市電</span></li>
+</ul>
+</section>
+<!--AREA-END-->
+
+<style>
+.btns{display:grid;gap:12px}
+.btn{display:block;text-decoration:none;background:var(--ban);color:#1f2a22;border-radius:16px;padding:16px 18px;min-height:44px;box-shadow:0 4px 0 #c99c12;font-size:19px;font-weight:800;text-align:center}
+.opt p{margin:0 0 6px;font-size:13px;opacity:.85}
+.opt img{display:none}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.btn strong{display:block;font-size:19px;font-weight:800;line-height:1.3}
+.btn small{font-size:13px}
+h3{font-size:18px;margin:26px 0 10px}
+</style>
+<h3>予約サイトから探す</h3>
+<div class="btns">
+<div class="opt"><p>全国の旅館・ホテルを比べて予約</p><a class="btn" id="b-jalan" href="https://px.a8.net/svt/ejp?a8mat=4BIQI3+20MY4I+14CS+64JTE" rel="nofollow">じゃらんnet</a>
+<img border="0" width="1" height="1" src="https://www10.a8.net/0.gif?a8mat=4BIQI3+20MY4I+14CS+64JTE" alt=""></div>
+<div class="opt"><p>国内も海外もまとめて検索</p><a class="btn" id="b-agoda" href="https://px.a8.net/svt/ejp?a8mat=4BIQI3+23M45E+4X1W+5YRHE" rel="nofollow">国内・海外ホテル格安予約のアゴダ</a>
+<img border="0" width="1" height="1" src="https://www10.a8.net/0.gif?a8mat=4BIQI3+23M45E+4X1W+5YRHE" alt=""></div>
+</div>
+
+<!--FURUSATO-START-->
+<h3>🎁旅に使えるふるさと納税</h3>
+<div class="btns">
+<div class="opt"><p>寄付して、旅先で使えるクーポンをもらう</p><a class="btn" id="b-furusato" href="https://hb.afl.rakuten.co.jp/hgc/5ae4264a.a9ab5d0f.5ae4264b.c37fc3ef/?pc=https%3A%2F%2Fevent.rakuten.co.jp%2Ffurusato%2Franking%2Ftravel-coupon%2F&link_type=hybrid_url&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6Imh5YnJpZF91cmwiLCJjb2wiOjF9" rel="nofollow sponsored">楽天ふるさと納税<small style="display:block">楽天トラベルクーポン ランキング</small></a></div>
+</div>
+<p style="font-size:13px;opacity:.85;margin:8px 0 0">※控除される寄付額の上限は人によって違います。各サイトのシミュレーションでご確認ください。</p>
+<!--FURUSATO-END-->
+
+<style>
+footer{margin-top:34px;text-align:center;font-size:13px;opacity:.85}
+footer a{font-weight:800}
+</style>
+<footer>
+<p>旅のネタは毎日Instagramで更新中<br><a href="https://www.instagram.com/gorira_buratabi/">@gorira_buratabi</a></p>
+<p>料金・営業時間などの最新情報は、各予約サイト・公式サイトでご確認ください。</p>
+<p id="ga-note" hidden>このページでは利用状況を知るためにGoogleアナリティクス(Cookieを使用)を利用しています。個人を特定する情報は集めていません。<br><a href="https://policies.google.com/technologies/partner-sites?hl=ja" rel="noopener">Googleによるデータの扱い</a></p>
+</footer>
+</main>
+<!-- アクセス解析: GA_ID に測定ID(G-XXXXXXXXXX)を入れると有効になる -->
+<script>
+(function(){
+  var GA_ID="";
+  if(!GA_ID) return;
+  var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id="+GA_ID;document.head.appendChild(s);
+  window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};
+  gtag("js",new Date());gtag("config",GA_ID);
+  document.getElementById("ga-note").hidden=false;
+})();
+</script>
+</body>
+</html>
