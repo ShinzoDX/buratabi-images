@@ -1,0 +1,16 @@
+{
+  "out_dir": "posts/2026-12-28-otaru",
+  "target": "家族向け",
+  "area": "北海道 小樽",
+  "title": "雪の旅3選",
+  "sub": "運河と灯りの冬の小樽",
+  "cover_photo": "https://images.pexels.com/photos/35505746/pexels-photo-35505746.jpeg",
+  "spots": [
+    {"name": "小樽運河", "lines": ["石の倉庫が並ぶ港町の景色", "小樽駅から徒歩約10〜15分"],
+     "photo": "https://images.pexels.com/photos/4862622/pexels-photo-4862622.jpeg"},
+    {"name": "小樽雪あかりの路", "lines": ["2027年2月6日〜13日・入場無料", "写真は冬の小樽の灯りです"],
+     "photo": "https://images.pexels.com/photos/31415727/pexels-photo-31415727.jpeg"},
+    {"name": "JRで行く雪の小樽", "lines": ["札幌からJRで行ける港町", "雪の日は運行情報をチェック"],
+     "photo": "https://images.pexels.com/photos/35837237/pexels-photo-35837237.jpeg"}
+  ]
+}
