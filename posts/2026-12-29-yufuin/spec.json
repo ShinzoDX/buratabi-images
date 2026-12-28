@@ -1,16 +1,34 @@
 {
-  "out_dir": "posts/2026-12-29-yufuin",
-  "target": "カップル向け",
-  "area": "大分 由布院",
-  "title": "絶景さんぽ3選",
-  "sub": "豊後富士を望む温泉の町",
-  "cover_photo": "https://images.pexels.com/photos/39396778/pexels-photo-39396778.jpeg",
-  "spots": [
-    {"name": "金鱗湖", "lines": ["湖畔をふたりでのんびり散歩", "由布院駅から徒歩約20分"],
-     "photo": "https://images.pexels.com/photos/39396773/pexels-photo-39396773.jpeg"},
-    {"name": "由布岳(豊後富士)", "lines": ["町の向こうにそびえる名峰", "標高1,583m"],
-     "photo": "https://images.pexels.com/photos/26966996/pexels-photo-26966996.jpeg"},
-    {"name": "夕暮れの由布院の町", "lines": ["夕日に染まる由布岳を眺めて", "駅から歩いて町をめぐろう"],
-     "photo": "https://images.pexels.com/photos/35590309/pexels-photo-35590309.jpeg"}
-  ]
+ "out_dir": "posts/2026-12-29-yufuin",
+ "target": "カップル向け",
+ "area": "大分 由布院",
+ "title": "絶景さんぽ3選",
+ "sub": "湖と山に囲まれた温泉の町",
+ "cover_photo": "https://images.pexels.com/photos/39396778/pexels-photo-39396778.jpeg",
+ "spots": [
+  {
+   "name": "金鱗湖",
+   "lines": [
+    "湖畔をふたりでのんびり散歩",
+    "由布院駅から徒歩約20分"
+   ],
+   "photo": "https://images.pexels.com/photos/39396773/pexels-photo-39396773.jpeg"
+  },
+  {
+   "name": "由布岳(豊後富士)",
+   "lines": [
+    "雲をまとってそびえる名峰",
+    "標高1,583m"
+   ],
+   "photo": "posts/2026-12-29-yufuin/crop_yufudake.jpg"
+  },
+  {
+   "name": "夕焼けの由布岳",
+   "lines": [
+    "夕日に染まる姿も美しい",
+    "由布院盆地の各所から眺められる"
+   ],
+   "photo": "posts/2026-12-29-yufuin/crop_yufudake_sunset.jpg"
+  }
+ ]
 }
