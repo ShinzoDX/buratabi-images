@@ -4,10 +4,31 @@
  "area": "広島 宮島",
  "title": "家族旅3選",
  "sub": "海に立つ鳥居と平和を学ぶ旅",
- "cover_photo": "posts/2026-12-30-hiroshima/crop_cover_torii.jpg",
+ "cover_photo": "posts/2026-12-30-hiroshima/crop_cover_aerial.jpg",
  "spots": [
-  {"name": "厳島神社", "lines": ["海にせり出す朱色の社殿", "宮島桟橋から徒歩約15分"], "photo": "posts/2026-12-30-hiroshima/crop_shrine.jpg"},
-  {"name": "宮島の大鳥居", "lines": ["砂浜から海に立つ鳥居を眺める", "宮島口から船で約10分"], "photo": "posts/2026-12-30-hiroshima/crop_beach_torii.jpg"},
-  {"name": "原爆ドーム", "lines": ["平和を学べる世界遺産", "広島駅から路面電車で約20分"], "photo": "posts/2026-12-30-hiroshima/crop_dome.jpg"}
+  {
+   "name": "厳島神社",
+   "lines": [
+    "海にせり出す朱色の社殿",
+    "宮島桟橋から徒歩約15分"
+   ],
+   "photo": "posts/2026-12-30-hiroshima/crop_shrine.jpg"
+  },
+  {
+   "name": "宮島の大鳥居",
+   "lines": [
+    "砂浜から海に立つ鳥居を眺める",
+    "宮島口からフェリーで約10分"
+   ],
+   "photo": "posts/2026-12-30-hiroshima/crop_beach_torii.jpg"
+  },
+  {
+   "name": "原爆ドーム",
+   "lines": [
+    "平和を学べる世界遺産",
+    "広島駅から路面電車で約20分"
+   ],
+   "photo": "posts/2026-12-30-hiroshima/crop_dome.jpg"
+  }
  ]
 }
