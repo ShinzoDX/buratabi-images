@@ -1,0 +1,13 @@
+{
+ "out_dir": "posts/2026-12-31-narai-takayama",
+ "target": "カップル向け",
+ "area": "長野・岐阜",
+ "title": "雪の町並み3選",
+ "sub": "木曽路から飛騨・白川郷へ",
+ "cover_photo": "https://images.pexels.com/photos/31209049/pexels-photo-31209049.jpeg",
+ "spots": [
+  {"name": "奈良井宿", "lines": ["南北約1kmの木曽路の宿場町", "JR奈良井駅から徒歩1分"], "photo": "posts/2026-12-31-narai-takayama/crop_narai.jpg"},
+  {"name": "高山の雪の町並み", "lines": ["雪の日の飛騨の木造の町", "古い町並みは駅から徒歩15分"], "photo": "https://images.pexels.com/photos/16500575/pexels-photo-16500575.jpeg"},
+  {"name": "白川郷", "lines": ["雪をかぶった合掌造りの集落", "高山駅からバスで約50分〜"], "photo": "https://images.pexels.com/photos/33755409/pexels-photo-33755409.jpeg"}
+ ]
+}
