@@ -1,0 +1,13 @@
+{
+ "out_dir": "posts/2027-01-01-asakusa",
+ "target": "家族向け",
+ "area": "東京 浅草",
+ "title": "初詣さんぽ3選",
+ "sub": "赤い門と五重塔の浅草寺",
+ "cover_photo": "https://images.pexels.com/photos/32132902/pexels-photo-32132902.jpeg",
+ "spots": [
+  {"name":"雷門","lines":["大きな赤ちょうちんが目印","浅草駅から徒歩5分"],"photo":"https://images.pexels.com/photos/21792352/pexels-photo-21792352.jpeg"},
+  {"name":"宝蔵門","lines":["赤い大きな門で本堂へ","仲見世通りの先にある"],"photo":"https://images.pexels.com/photos/33297792/pexels-photo-33297792.jpeg"},
+  {"name":"夜の浅草寺","lines":["灯りにうかぶ本堂と五重塔","泊まって夜の景色も"],"photo":"https://images.pexels.com/photos/30944529/pexels-photo-30944529.jpeg"}
+ ]
+}
