@@ -1,0 +1,13 @@
+{
+ "out_dir": "posts/2027-01-02-furusato",
+ "target": "家族向け",
+ "area": "日光・箱根・京都",
+ "title": "旅して応援3選",
+ "sub": "旅先で使える返礼品",
+ "cover_photo": "https://images.pexels.com/photos/31321993/pexels-photo-31321993.jpeg",
+ "spots": [
+  {"name":"栃木 日光東照宮のまち","lines":["雪の日光旅に使えるクーポン","寄付10,000円〜(各ページで確認)"],"photo":"https://images.pexels.com/photos/30988646/pexels-photo-30988646.jpeg"},
+  {"name":"神奈川 箱根町","lines":["湯本温泉の宿で使えるクーポン","寄付20,000円〜(各ページで確認)"],"photo":"https://images.pexels.com/photos/31133221/pexels-photo-31133221.jpeg"},
+  {"name":"京都府 京都市","lines":["京都旅に使えるクーポン","寄付3,000円〜(各ページで確認)"],"photo":"https://images.pexels.com/photos/36717832/pexels-photo-36717832.jpeg"}
+ ]
+}
